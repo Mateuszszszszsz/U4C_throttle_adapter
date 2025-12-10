@@ -1,0 +1,12 @@
+../Core/Src/main.c:89:5:main	8	static
+../Core/Src/main.c:159:6:SystemClock_Config	64	static
+../Core/Src/main.c:196:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:255:13:MX_SPI1_Init	8	static
+../Core/Src/main.c:295:13:MX_TIM1_Init	40	static
+../Core/Src/main.c:343:13:MX_TIM14_Init	8	static
+../Core/Src/main.c:374:13:MX_TIM16_Init	8	static
+../Core/Src/main.c:406:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:454:13:MX_GPIO_Init	56	static
+../Core/Src/main.c:510:10:filter1	56	static
+../Core/Src/main.c:540:6:HAL_TIM_PeriodElapsedCallback	80	static
+../Core/Src/main.c:634:6:Error_Handler	8	static,ignoring_inline_asm

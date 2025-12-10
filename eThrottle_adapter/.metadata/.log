@@ -1,0 +1,31 @@
+!SESSION 2025-07-30 08:34:04.237 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=pl_PL
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-07-30 08:34:31.806
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-07-30 08:34:31.809
+!MESSAGE Log4j2 initialized with config file C:\Users\msikorski\Desktop\4-20mA_CAN_Tranciever_APODS\4-20mA_CAN_Tranciever_APODS\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-07-30 08:34:39.145
+!MESSAGE Started RMI Server, listening on port 41337
+!SESSION 2025-07-30 08:40:56.087 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=pl_PL
+Framework arguments:  C:\Users\msikorski\Desktop\4-20mA_CAN_Tranciever_APODS\4-20mA_CAN_Tranciever_APODS\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\Users\msikorski\Desktop\4-20mA_CAN_Tranciever_APODS\4-20mA_CAN_Tranciever_APODS\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-07-30 08:41:06.665
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-07-30 08:41:06.667
+!MESSAGE Log4j2 initialized with config file C:\Users\msikorski\Desktop\4-20mA_CAN_Tranciever_APODS\4-20mA_CAN_Tranciever_APODS\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-07-30 08:41:11.685
+!MESSAGE Started RMI Server, listening on port 41337
